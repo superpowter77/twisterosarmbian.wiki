@@ -6,6 +6,8 @@ Welcome to the twisterosarmbian wiki!
 ### Installation
 ### Troubleshooting
 
+
+
 If you're still having trouble, feel free to join us in our discord channel
 
 TwisterOS Armbian is better supported in Rockpi4B, RockPi4C and RockPro64 boards. 
